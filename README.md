@@ -1,12 +1,15 @@
-ILNumerics.Community.Interactive  
-(= [.NET Interactive](https://github.com/dotnet/interactive) + [ILNumerics](https://ilnumerics.net/) + Plotly)
-==========
-[![Nuget](https://img.shields.io/nuget/v/ILNumerics.Community.Interactive?style=flat-square&logo=nuget&color=blue)](https://www.nuget.org/packages/ILNumerics.Community.Interactive)
+# ILNumerics.Community.Interactive
 
-ILNInteractive provides:
+![Deprecated](https://img.shields.io/badge/STATUS-DEPRECATED-critical?style=for-the-badge) ![Archived](https://img.shields.io/badge/ARCHIVED-2026--02--26-grey?style=for-the-badge)
 
-- Support for ILNumerics (https://ilnumerics.net/) in .NET Interactive (https://github.com/dotnet/interactive)
-- Export functionality for ILNumerics scene graphs and plot cubes to [Plotly](https://plotly.com/) (interactive data visualization package) via WebExport (https://github.com/ILNumericsCommunity/WebExport).
+> [!IMPORTANT]
+> **This repository is archived.** The ILNumerics extension for [.NET Interactive](https://github.com/dotnet/interactive) is no longer maintained. The [ILNInteractive NuGet package](https://www.nuget.org/packages/ILNInteractive/0.9.55) is deprecated and unlisted.
+>
+> To export ILNumerics scenes and plot cubes to Plotly, use [ILNumerics Community WebExport](https://github.com/ILNumericsCommunity/WebExport) directly.
+
+## Archived implementation
+
+ILNInteractive added [ILNumerics](https://ilnumerics.net/) support to .NET Interactive notebooks and used WebExport for interactive [Plotly](https://plotly.com/) charts.
 
 ## Demo
 
